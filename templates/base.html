@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Hiring & Recruitment System</title>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50 min-h-screen">
+    
+    <!-- NAVBAR -->
+    <nav class="bg-white shadow-md px-8 py-4 flex justify-between items-center sticky top-0 z-50">
+        <h1 class="text-2xl font-extrabold text-indigo-600 tracking-wide">
+            HR Recruitment System
+        </h1>
+
+        <div class="space-x-6 text-lg font-medium">
+            <a href="/dashboard">Dashboard</a>
+            <a href="/admin">Admin</a>
+            <a href="/hr">HR Panel</a>
+            <a href="/applicant">Applicant</a>
+        </div>
+    </nav>
+
+    <!-- PAGE CONTENT -->
+    <main class="px-8 py-6">
+        {% block content %}{% endblock %}
+    </main>
+
+</body>
+</html>

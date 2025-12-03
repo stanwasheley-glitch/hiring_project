@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - HR System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h1>HR Recruitment System</h1>
+    <div>
+        <a href="{{ url_for('dashboard') }}">Dashboard</a>
+        
+        {% if user == 'admin' %}
+            <a href="{{ url_for('admin_dashboard') }}">Admin</a>
+        {% endif %}
+        
+        <a href="{{ url_for('hr') }}">HR Panel</a>
+        <a href="{{ url_for('applicant') }}">Applicant</a>
+    </div>
+</nav>
+
+<main>
+    <h2 class="section-title">Dashboard Overview</h2>
+
+    <!-- Top Cards -->
+    <div class="grid">
+        <div class="card">
+            <h3 class="card-title">Total Employees</h3>
+            <p class="card-number">{{ total_employees }}</p>
+        </div>
+
+        <div class="card">
+            <h3 class="card-title">Departments</h3>
+            <p class="card-number">{{ total_departments }}</p>
+        </div>
+
+        <div class="card">
+            <h3 class="card-title">Average Salary</h3>
+            <p class="card-number">${{ avg_salary }}</p>
+        </div>
+
+                <!-- Login/Register or Logout -->
+        <div class="card">
+            <h3 class="card-title">User Access</h3>
+            <div class="btn-group">
+                {% if user %}
+                    <span>Logged in as: {{ user }}</span>
+                    <a href="{{ url_for('logout') }}" class="btn btn-secondary">Logout</a>
+                {% else %}
+                    <a href="{{ url_for('login') }}" class="btn">Login</a>
+                    <a href="{{ url_for('register') }}" class="btn btn-secondary">Register</a>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+    <!-- Recent Hires Table -->
+    <section class="recent-hires">
+        <h3 class="section-subtitle">Recent Hires</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Position</th>
+                    <th>Department</th>
+                    <th>Hire Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for hire in recent_hires %}
+                <tr>
+                    <td>{{ hire.name }}</td>
+                    <td>{{ hire.position }}</td>
+                    <td>{{ hire.department }}</td>
+                    <td>{{ hire.hire_date }}</td>
+                    <td>{{ hire.status }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </section>
+
+</main>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Panel - HR System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/hr.css') }}">
+
+</head>
+<body>
+
+<nav>
+    <h1>HR Recruitment System</h1>
+    <div>
+        <a href="{{ url_for('dashboard') }}">Dashboard</a>
+        <a href="{{ url_for('admin_dashboard') }}">Admin</a>
+        <a href="{{ url_for('hr') }}">HR Panel</a>
+        <a href="{{ url_for('applicant') }}">Applicant</a>
+    </div>
+</nav>
+
+<main>z
+    <h2 class="section-title">HR Panel</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3 class="card-title">Applicants for Screening</h3>
+            <ul style="color:#0b132b; margin-left:1rem; list-style-type: disc;">
+                <li>Juan Dela Cruz</li>
+                <li>Maria Santos</li>
+                <li>Alex Reyes</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3 class="card-title">Interview Schedule</h3>
+            <button class="btn">Schedule Interview</button>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>

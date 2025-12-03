@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - HR System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/admin_dashboard.css') }}">
+
+</head>
+<body>
+
+<nav>
+    <h1>HR Recruitment System</h1>
+    <div>
+        <a href="{{ url_for('dashboard') }}">Dashboard</a>
+        <a href="{{ url_for('admin_dashboard') }}">Admin</a>
+        <a href="{{ url_for('hr') }}">HR Panel</a>
+        <a href="{{ url_for('applicant') }}">Applicant</a>
+    </div>
+</nav>
+
+<main>
+    <h2 class="section-title">Admin Dashboard</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3 class="card-title">Manage Job Posts</h3>
+            <p class="card-text">Create, update, or delete job openings.</p>
+            <button class="btn">Add New Job Post</button>
+        </div>
+
+        <div class="card">
+            <h3 class="card-title">Manage HR Staff</h3>
+            <p class="card-text">Add or remove HR personnel accounts.</p>
+            <button class="btn">Add HR Staff</button>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>

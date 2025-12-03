@@ -1,0 +1,73 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f6f8 url('https://www.transparenttextures.com/patterns/cubes.png') repeat;
+    color: #333;
+}
+
+/* Navbar */
+nav {
+    background: linear-gradient(90deg, #4f46e5, #6366f1);
+    color: #fff;
+    padding: 1rem 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+nav h1 { font-size: 1.8rem; }
+nav a {
+    color: #fff;
+    margin-left: 1.5rem;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.3rem 0.6rem;
+    border-radius: 0.3rem;
+}
+nav a:hover { background-color: rgba(255,255,255,0.2); }
+
+/* Main */
+main { padding: 2rem 3rem; }
+
+/* Section Titles */
+.section-title { font-size: 2rem; margin-bottom: 1.5rem; color: #1f2937; }
+.section-subtitle { font-size: 1.5rem; margin: 1.5rem 0; color: #4f46e5; }
+
+/* Grid Layout */
+.grid { display: flex; flex-wrap: wrap; gap: 2rem; margin-bottom: 2rem; }
+.card {
+    background-color: #fff;
+    border-radius: 1rem;
+    padding: 2rem;
+    flex: 1 1 220px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    text-align: center;
+}
+.card:hover { transform: translateY(-3px); box-shadow: 0 12px 24px rgba(0,0,0,0.15); }
+.card-title { font-size: 1.2rem; color: #4f46e5; margin-bottom: 0.5rem; }
+.card-number { font-size: 2rem; font-weight: bold; color: #1f2937; }
+
+/* Buttons */
+.btn { background: #4f46e5; color: #fff; padding: 0.6rem 1.5rem; border-radius: 0.5rem; text-decoration: none; display: inline-block; margin: 0.2rem; }
+.btn:hover { background: #6366f1; }
+.btn-secondary { background: #818cf8; }
+.btn-secondary:hover { background: #6366f1; }
+
+/* Recent Hires Table */
+.recent-hires table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+.recent-hires th, .recent-hires td {
+    padding: 0.8rem 1rem;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+.recent-hires th { background: #4f46e5; color: #fff; }
+.recent-hires tr:hover { background: #f3f4f6; }

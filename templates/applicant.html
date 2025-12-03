@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Applicant Portal - HR System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/applicant.css') }}">
+
+</head>
+<body>
+
+<nav>
+    <h1>HR Recruitment System</h1>
+    <div>
+        <a href="{{ url_for('dashboard') }}">Dashboard</a>
+        <a href="{{ url_for('admin_dashboard') }}">Admin</a>
+        <a href="{{ url_for('hr') }}">HR Panel</a>
+        <a href="{{ url_for('applicant') }}">Applicant</a>
+    </div>
+</nav>
+
+<main>
+    <h2 class="section-title">Applicant Portal</h2>
+
+    <div class="card">
+        <h3 class="card-title">Apply for a Job</h3>
+        <p class="card-text">Browse available job openings and submit your application.</p>
+        <button class="btn">View Job Openings</button>
+    </div>
+
+    <div class="card">
+        <h3 class="card-title">Application Status</h3>
+        <p class="card-text">You have 1 active application in review.</p>
+    </div>
+</main>
+
+</body>
+</html>
